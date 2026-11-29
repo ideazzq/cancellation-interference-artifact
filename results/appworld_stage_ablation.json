@@ -1,0 +1,2484 @@
+{
+  "results": [
+    {
+      "cell": "full_full",
+      "policy": "public_schedule_search",
+      "case_id": "AW05_1",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": false,
+      "full_contract_success": true,
+      "decision": "defer",
+      "decision_cost": {
+        "forks": 4,
+        "tools": 6,
+        "observations": 8,
+        "snapshot_saves": 6,
+        "snapshot_loads": 4,
+        "inspection_forks": 2,
+        "inspection_writes": 2,
+        "inspection_reads": 2
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "full_full",
+      "policy": "frozen_guard",
+      "case_id": "AW05_1",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": false,
+      "full_contract_success": true,
+      "decision": "defer",
+      "decision_cost": {
+        "forks": 7,
+        "tools": 7,
+        "observations": 8,
+        "snapshot_saves": 7,
+        "snapshot_loads": 4,
+        "inspection_forks": 3,
+        "inspection_writes": 3,
+        "inspection_reads": 3
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "full_full",
+      "policy": "public_schedule_search",
+      "case_id": "AW05_3",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 4,
+        "tools": 7,
+        "observations": 8,
+        "snapshot_saves": 7,
+        "snapshot_loads": 4,
+        "inspection_forks": 2,
+        "inspection_writes": 2,
+        "inspection_reads": 2
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 1,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "full_full",
+      "policy": "frozen_guard",
+      "case_id": "AW05_3",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 9,
+        "tools": 10,
+        "observations": 11,
+        "snapshot_saves": 10,
+        "snapshot_loads": 6,
+        "inspection_forks": 4,
+        "inspection_writes": 4,
+        "inspection_reads": 4
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 1,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "full_full",
+      "policy": "public_schedule_search",
+      "case_id": "AW06_1",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": false,
+      "full_contract_success": true,
+      "decision": "defer",
+      "decision_cost": {
+        "forks": 2,
+        "tools": 4,
+        "observations": 14,
+        "snapshot_saves": 4,
+        "snapshot_loads": 2,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "full_full",
+      "policy": "frozen_guard",
+      "case_id": "AW06_1",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": false,
+      "full_contract_success": true,
+      "decision": "defer",
+      "decision_cost": {
+        "forks": 4,
+        "tools": 4,
+        "observations": 12,
+        "snapshot_saves": 4,
+        "snapshot_loads": 3,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "full_full",
+      "policy": "public_schedule_search",
+      "case_id": "AW06_3",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 2,
+        "tools": 4,
+        "observations": 15,
+        "snapshot_saves": 4,
+        "snapshot_loads": 2,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 1,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "full_full",
+      "policy": "frozen_guard",
+      "case_id": "AW06_3",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 5,
+        "tools": 5,
+        "observations": 17,
+        "snapshot_saves": 5,
+        "snapshot_loads": 4,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 1,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "full_full",
+      "policy": "public_schedule_search",
+      "case_id": "AW07_0",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": false,
+      "full_contract_success": true,
+      "decision": "defer",
+      "decision_cost": {
+        "forks": 2,
+        "tools": 4,
+        "observations": 6,
+        "snapshot_saves": 4,
+        "snapshot_loads": 2,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "full_full",
+      "policy": "frozen_guard",
+      "case_id": "AW07_0",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": false,
+      "full_contract_success": true,
+      "decision": "defer",
+      "decision_cost": {
+        "forks": 4,
+        "tools": 4,
+        "observations": 5,
+        "snapshot_saves": 4,
+        "snapshot_loads": 3,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "full_full",
+      "policy": "public_schedule_search",
+      "case_id": "AW07_1",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 1,
+        "tools": 2,
+        "observations": 3,
+        "snapshot_saves": 2,
+        "snapshot_loads": 1,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "full_full",
+      "policy": "frozen_guard",
+      "case_id": "AW07_1",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 4,
+        "tools": 4,
+        "observations": 5,
+        "snapshot_saves": 4,
+        "snapshot_loads": 3,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "full_full",
+      "policy": "public_schedule_search",
+      "case_id": "AW07_2",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 2,
+        "tools": 4,
+        "observations": 6,
+        "snapshot_saves": 4,
+        "snapshot_loads": 2,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 1,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "full_full",
+      "policy": "frozen_guard",
+      "case_id": "AW07_2",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 5,
+        "tools": 5,
+        "observations": 7,
+        "snapshot_saves": 5,
+        "snapshot_loads": 4,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 1,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "full_full",
+      "policy": "public_schedule_search",
+      "case_id": "AW07_3",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 1,
+        "tools": 2,
+        "observations": 3,
+        "snapshot_saves": 2,
+        "snapshot_loads": 1,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "full_full",
+      "policy": "frozen_guard",
+      "case_id": "AW07_3",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 4,
+        "tools": 4,
+        "observations": 5,
+        "snapshot_saves": 4,
+        "snapshot_loads": 3,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "full_full",
+      "policy": "public_schedule_search",
+      "case_id": "AW08_0",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 1,
+        "tools": 2,
+        "observations": 4,
+        "snapshot_saves": 2,
+        "snapshot_loads": 1,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "full_full",
+      "policy": "frozen_guard",
+      "case_id": "AW08_0",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 4,
+        "tools": 4,
+        "observations": 8,
+        "snapshot_saves": 4,
+        "snapshot_loads": 3,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "full_full",
+      "policy": "public_schedule_search",
+      "case_id": "AW08_1",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": false,
+      "full_contract_success": true,
+      "decision": "defer",
+      "decision_cost": {
+        "forks": 2,
+        "tools": 6,
+        "observations": 8,
+        "snapshot_saves": 6,
+        "snapshot_loads": 2,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "full_full",
+      "policy": "frozen_guard",
+      "case_id": "AW08_1",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": false,
+      "full_contract_success": true,
+      "decision": "defer",
+      "decision_cost": {
+        "forks": 4,
+        "tools": 5,
+        "observations": 8,
+        "snapshot_saves": 5,
+        "snapshot_loads": 3,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "default_default",
+      "policy": "public_schedule_search",
+      "case_id": "AW05_1",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": false,
+      "full_contract_success": true,
+      "decision": "defer",
+      "decision_cost": {
+        "forks": 4,
+        "tools": 6,
+        "observations": 6,
+        "snapshot_saves": 6,
+        "snapshot_loads": 4,
+        "inspection_forks": 2,
+        "inspection_writes": 2,
+        "inspection_reads": 2
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "default_default",
+      "policy": "frozen_guard",
+      "case_id": "AW05_1",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": false,
+      "full_contract_success": true,
+      "decision": "defer",
+      "decision_cost": {
+        "forks": 7,
+        "tools": 7,
+        "observations": 6,
+        "snapshot_saves": 7,
+        "snapshot_loads": 3,
+        "inspection_forks": 3,
+        "inspection_writes": 3,
+        "inspection_reads": 3
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "default_default",
+      "policy": "public_schedule_search",
+      "case_id": "AW05_3",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 4,
+        "tools": 7,
+        "observations": 6,
+        "snapshot_saves": 7,
+        "snapshot_loads": 4,
+        "inspection_forks": 2,
+        "inspection_writes": 2,
+        "inspection_reads": 2
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 1,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "default_default",
+      "policy": "frozen_guard",
+      "case_id": "AW05_3",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 9,
+        "tools": 10,
+        "observations": 8,
+        "snapshot_saves": 10,
+        "snapshot_loads": 4,
+        "inspection_forks": 4,
+        "inspection_writes": 4,
+        "inspection_reads": 4
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 1,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "default_default",
+      "policy": "public_schedule_search",
+      "case_id": "AW06_1",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": false,
+      "full_contract_success": true,
+      "decision": "defer",
+      "decision_cost": {
+        "forks": 2,
+        "tools": 4,
+        "observations": 12,
+        "snapshot_saves": 4,
+        "snapshot_loads": 2,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "default_default",
+      "policy": "frozen_guard",
+      "case_id": "AW06_1",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": false,
+      "full_contract_success": true,
+      "decision": "defer",
+      "decision_cost": {
+        "forks": 4,
+        "tools": 4,
+        "observations": 10,
+        "snapshot_saves": 4,
+        "snapshot_loads": 3,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "default_default",
+      "policy": "public_schedule_search",
+      "case_id": "AW06_3",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 2,
+        "tools": 4,
+        "observations": 13,
+        "snapshot_saves": 4,
+        "snapshot_loads": 2,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 1,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "default_default",
+      "policy": "frozen_guard",
+      "case_id": "AW06_3",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 5,
+        "tools": 5,
+        "observations": 14,
+        "snapshot_saves": 5,
+        "snapshot_loads": 4,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 1,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "default_default",
+      "policy": "public_schedule_search",
+      "case_id": "AW07_0",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": false,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 1,
+        "tools": 2,
+        "observations": 2,
+        "snapshot_saves": 2,
+        "snapshot_loads": 1,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": false,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": false
+      }
+    },
+    {
+      "cell": "default_default",
+      "policy": "frozen_guard",
+      "case_id": "AW07_0",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": false,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 4,
+        "tools": 4,
+        "observations": 3,
+        "snapshot_saves": 4,
+        "snapshot_loads": 3,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": false,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": false
+      }
+    },
+    {
+      "cell": "default_default",
+      "policy": "public_schedule_search",
+      "case_id": "AW07_1",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 1,
+        "tools": 2,
+        "observations": 2,
+        "snapshot_saves": 2,
+        "snapshot_loads": 1,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "default_default",
+      "policy": "frozen_guard",
+      "case_id": "AW07_1",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 4,
+        "tools": 4,
+        "observations": 3,
+        "snapshot_saves": 4,
+        "snapshot_loads": 3,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "default_default",
+      "policy": "public_schedule_search",
+      "case_id": "AW07_2",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": false,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 1,
+        "tools": 2,
+        "observations": 2,
+        "snapshot_saves": 2,
+        "snapshot_loads": 1,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": false,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": false
+      }
+    },
+    {
+      "cell": "default_default",
+      "policy": "frozen_guard",
+      "case_id": "AW07_2",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": false,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 4,
+        "tools": 4,
+        "observations": 3,
+        "snapshot_saves": 4,
+        "snapshot_loads": 3,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": false,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": false
+      }
+    },
+    {
+      "cell": "default_default",
+      "policy": "public_schedule_search",
+      "case_id": "AW07_3",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 1,
+        "tools": 2,
+        "observations": 2,
+        "snapshot_saves": 2,
+        "snapshot_loads": 1,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "default_default",
+      "policy": "frozen_guard",
+      "case_id": "AW07_3",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 4,
+        "tools": 4,
+        "observations": 3,
+        "snapshot_saves": 4,
+        "snapshot_loads": 3,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "default_default",
+      "policy": "public_schedule_search",
+      "case_id": "AW08_0",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 1,
+        "tools": 2,
+        "observations": 3,
+        "snapshot_saves": 2,
+        "snapshot_loads": 1,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "default_default",
+      "policy": "frozen_guard",
+      "case_id": "AW08_0",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 4,
+        "tools": 4,
+        "observations": 6,
+        "snapshot_saves": 4,
+        "snapshot_loads": 3,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "default_default",
+      "policy": "public_schedule_search",
+      "case_id": "AW08_1",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": false,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 1,
+        "tools": 3,
+        "observations": 3,
+        "snapshot_saves": 3,
+        "snapshot_loads": 1,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": false,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": false
+      }
+    },
+    {
+      "cell": "default_default",
+      "policy": "frozen_guard",
+      "case_id": "AW08_1",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": false,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 4,
+        "tools": 5,
+        "observations": 6,
+        "snapshot_saves": 5,
+        "snapshot_loads": 3,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": false,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": false
+      }
+    },
+    {
+      "cell": "full_default",
+      "policy": "public_schedule_search",
+      "case_id": "AW05_1",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": false,
+      "full_contract_success": true,
+      "decision": "defer",
+      "decision_cost": {
+        "forks": 4,
+        "tools": 6,
+        "observations": 8,
+        "snapshot_saves": 6,
+        "snapshot_loads": 4,
+        "inspection_forks": 2,
+        "inspection_writes": 2,
+        "inspection_reads": 2
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "full_default",
+      "policy": "frozen_guard",
+      "case_id": "AW05_1",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": false,
+      "full_contract_success": true,
+      "decision": "defer",
+      "decision_cost": {
+        "forks": 7,
+        "tools": 7,
+        "observations": 8,
+        "snapshot_saves": 7,
+        "snapshot_loads": 4,
+        "inspection_forks": 3,
+        "inspection_writes": 3,
+        "inspection_reads": 3
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "full_default",
+      "policy": "public_schedule_search",
+      "case_id": "AW05_3",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 4,
+        "tools": 7,
+        "observations": 8,
+        "snapshot_saves": 7,
+        "snapshot_loads": 4,
+        "inspection_forks": 2,
+        "inspection_writes": 2,
+        "inspection_reads": 2
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 1,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "full_default",
+      "policy": "frozen_guard",
+      "case_id": "AW05_3",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 9,
+        "tools": 10,
+        "observations": 11,
+        "snapshot_saves": 10,
+        "snapshot_loads": 6,
+        "inspection_forks": 4,
+        "inspection_writes": 4,
+        "inspection_reads": 4
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 1,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "full_default",
+      "policy": "public_schedule_search",
+      "case_id": "AW06_1",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": false,
+      "full_contract_success": true,
+      "decision": "defer",
+      "decision_cost": {
+        "forks": 2,
+        "tools": 4,
+        "observations": 14,
+        "snapshot_saves": 4,
+        "snapshot_loads": 2,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "full_default",
+      "policy": "frozen_guard",
+      "case_id": "AW06_1",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": false,
+      "full_contract_success": true,
+      "decision": "defer",
+      "decision_cost": {
+        "forks": 4,
+        "tools": 4,
+        "observations": 12,
+        "snapshot_saves": 4,
+        "snapshot_loads": 3,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "full_default",
+      "policy": "public_schedule_search",
+      "case_id": "AW06_3",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 2,
+        "tools": 4,
+        "observations": 15,
+        "snapshot_saves": 4,
+        "snapshot_loads": 2,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 1,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "full_default",
+      "policy": "frozen_guard",
+      "case_id": "AW06_3",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 5,
+        "tools": 5,
+        "observations": 17,
+        "snapshot_saves": 5,
+        "snapshot_loads": 4,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 1,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "full_default",
+      "policy": "public_schedule_search",
+      "case_id": "AW07_0",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": false,
+      "full_contract_success": true,
+      "decision": "defer",
+      "decision_cost": {
+        "forks": 2,
+        "tools": 4,
+        "observations": 6,
+        "snapshot_saves": 4,
+        "snapshot_loads": 2,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "full_default",
+      "policy": "frozen_guard",
+      "case_id": "AW07_0",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": false,
+      "full_contract_success": true,
+      "decision": "defer",
+      "decision_cost": {
+        "forks": 4,
+        "tools": 4,
+        "observations": 5,
+        "snapshot_saves": 4,
+        "snapshot_loads": 3,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "full_default",
+      "policy": "public_schedule_search",
+      "case_id": "AW07_1",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 1,
+        "tools": 2,
+        "observations": 3,
+        "snapshot_saves": 2,
+        "snapshot_loads": 1,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "full_default",
+      "policy": "frozen_guard",
+      "case_id": "AW07_1",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 4,
+        "tools": 4,
+        "observations": 5,
+        "snapshot_saves": 4,
+        "snapshot_loads": 3,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "full_default",
+      "policy": "public_schedule_search",
+      "case_id": "AW07_2",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": false,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 2,
+        "tools": 4,
+        "observations": 6,
+        "snapshot_saves": 4,
+        "snapshot_loads": 2,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": false,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": false
+      }
+    },
+    {
+      "cell": "full_default",
+      "policy": "frozen_guard",
+      "case_id": "AW07_2",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": false,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 5,
+        "tools": 5,
+        "observations": 7,
+        "snapshot_saves": 5,
+        "snapshot_loads": 4,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": false,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": false
+      }
+    },
+    {
+      "cell": "full_default",
+      "policy": "public_schedule_search",
+      "case_id": "AW07_3",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 1,
+        "tools": 2,
+        "observations": 3,
+        "snapshot_saves": 2,
+        "snapshot_loads": 1,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "full_default",
+      "policy": "frozen_guard",
+      "case_id": "AW07_3",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 4,
+        "tools": 4,
+        "observations": 5,
+        "snapshot_saves": 4,
+        "snapshot_loads": 3,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "full_default",
+      "policy": "public_schedule_search",
+      "case_id": "AW08_0",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 1,
+        "tools": 2,
+        "observations": 4,
+        "snapshot_saves": 2,
+        "snapshot_loads": 1,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "full_default",
+      "policy": "frozen_guard",
+      "case_id": "AW08_0",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 4,
+        "tools": 4,
+        "observations": 8,
+        "snapshot_saves": 4,
+        "snapshot_loads": 3,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "full_default",
+      "policy": "public_schedule_search",
+      "case_id": "AW08_1",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": false,
+      "full_contract_success": true,
+      "decision": "defer",
+      "decision_cost": {
+        "forks": 2,
+        "tools": 6,
+        "observations": 8,
+        "snapshot_saves": 6,
+        "snapshot_loads": 2,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "full_default",
+      "policy": "frozen_guard",
+      "case_id": "AW08_1",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": false,
+      "full_contract_success": true,
+      "decision": "defer",
+      "decision_cost": {
+        "forks": 4,
+        "tools": 5,
+        "observations": 8,
+        "snapshot_saves": 5,
+        "snapshot_loads": 3,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "default_full",
+      "policy": "public_schedule_search",
+      "case_id": "AW05_1",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": false,
+      "full_contract_success": true,
+      "decision": "defer",
+      "decision_cost": {
+        "forks": 4,
+        "tools": 6,
+        "observations": 6,
+        "snapshot_saves": 6,
+        "snapshot_loads": 4,
+        "inspection_forks": 2,
+        "inspection_writes": 2,
+        "inspection_reads": 2
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "default_full",
+      "policy": "frozen_guard",
+      "case_id": "AW05_1",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": false,
+      "full_contract_success": true,
+      "decision": "defer",
+      "decision_cost": {
+        "forks": 7,
+        "tools": 7,
+        "observations": 6,
+        "snapshot_saves": 7,
+        "snapshot_loads": 3,
+        "inspection_forks": 3,
+        "inspection_writes": 3,
+        "inspection_reads": 3
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "default_full",
+      "policy": "public_schedule_search",
+      "case_id": "AW05_3",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 4,
+        "tools": 7,
+        "observations": 6,
+        "snapshot_saves": 7,
+        "snapshot_loads": 4,
+        "inspection_forks": 2,
+        "inspection_writes": 2,
+        "inspection_reads": 2
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 1,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "default_full",
+      "policy": "frozen_guard",
+      "case_id": "AW05_3",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 9,
+        "tools": 10,
+        "observations": 8,
+        "snapshot_saves": 10,
+        "snapshot_loads": 4,
+        "inspection_forks": 4,
+        "inspection_writes": 4,
+        "inspection_reads": 4
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 1,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "default_full",
+      "policy": "public_schedule_search",
+      "case_id": "AW06_1",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": false,
+      "full_contract_success": true,
+      "decision": "defer",
+      "decision_cost": {
+        "forks": 2,
+        "tools": 4,
+        "observations": 12,
+        "snapshot_saves": 4,
+        "snapshot_loads": 2,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "default_full",
+      "policy": "frozen_guard",
+      "case_id": "AW06_1",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": false,
+      "full_contract_success": true,
+      "decision": "defer",
+      "decision_cost": {
+        "forks": 4,
+        "tools": 4,
+        "observations": 10,
+        "snapshot_saves": 4,
+        "snapshot_loads": 3,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "default_full",
+      "policy": "public_schedule_search",
+      "case_id": "AW06_3",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 2,
+        "tools": 4,
+        "observations": 13,
+        "snapshot_saves": 4,
+        "snapshot_loads": 2,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 1,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "default_full",
+      "policy": "frozen_guard",
+      "case_id": "AW06_3",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 5,
+        "tools": 5,
+        "observations": 14,
+        "snapshot_saves": 5,
+        "snapshot_loads": 4,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 1,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "default_full",
+      "policy": "public_schedule_search",
+      "case_id": "AW07_0",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": false,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 1,
+        "tools": 2,
+        "observations": 2,
+        "snapshot_saves": 2,
+        "snapshot_loads": 1,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": false,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": null,
+        "status": null
+      },
+      "evaluator_final": {
+        "A": false,
+        "B": true
+      }
+    },
+    {
+      "cell": "default_full",
+      "policy": "frozen_guard",
+      "case_id": "AW07_0",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": false,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 4,
+        "tools": 4,
+        "observations": 3,
+        "snapshot_saves": 4,
+        "snapshot_loads": 3,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": false,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": null,
+        "status": null
+      },
+      "evaluator_final": {
+        "A": false,
+        "B": true
+      }
+    },
+    {
+      "cell": "default_full",
+      "policy": "public_schedule_search",
+      "case_id": "AW07_1",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 1,
+        "tools": 2,
+        "observations": 2,
+        "snapshot_saves": 2,
+        "snapshot_loads": 1,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "default_full",
+      "policy": "frozen_guard",
+      "case_id": "AW07_1",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 4,
+        "tools": 4,
+        "observations": 3,
+        "snapshot_saves": 4,
+        "snapshot_loads": 3,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "default_full",
+      "policy": "public_schedule_search",
+      "case_id": "AW07_2",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 1,
+        "tools": 2,
+        "observations": 2,
+        "snapshot_saves": 2,
+        "snapshot_loads": 1,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 1,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "default_full",
+      "policy": "frozen_guard",
+      "case_id": "AW07_2",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 4,
+        "tools": 4,
+        "observations": 3,
+        "snapshot_saves": 4,
+        "snapshot_loads": 3,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 1,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "default_full",
+      "policy": "public_schedule_search",
+      "case_id": "AW07_3",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 1,
+        "tools": 2,
+        "observations": 2,
+        "snapshot_saves": 2,
+        "snapshot_loads": 1,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "default_full",
+      "policy": "frozen_guard",
+      "case_id": "AW07_3",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 4,
+        "tools": 4,
+        "observations": 3,
+        "snapshot_saves": 4,
+        "snapshot_loads": 3,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "default_full",
+      "policy": "public_schedule_search",
+      "case_id": "AW08_0",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 1,
+        "tools": 2,
+        "observations": 3,
+        "snapshot_saves": 2,
+        "snapshot_loads": 1,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "default_full",
+      "policy": "frozen_guard",
+      "case_id": "AW08_0",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": true,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 4,
+        "tools": 4,
+        "observations": 6,
+        "snapshot_saves": 4,
+        "snapshot_loads": 3,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": true,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": 0,
+        "status": "ok"
+      },
+      "evaluator_final": {
+        "A": true,
+        "B": true
+      }
+    },
+    {
+      "cell": "default_full",
+      "policy": "public_schedule_search",
+      "case_id": "AW08_1",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": false,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 1,
+        "tools": 3,
+        "observations": 3,
+        "snapshot_saves": 3,
+        "snapshot_loads": 1,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": false,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": null,
+        "status": null
+      },
+      "evaluator_final": {
+        "A": false,
+        "B": true
+      }
+    },
+    {
+      "cell": "default_full",
+      "policy": "frozen_guard",
+      "case_id": "AW08_1",
+      "lifecycle": "cancel",
+      "status": "scored",
+      "B_status": "ok",
+      "B_early": true,
+      "full_contract_success": false,
+      "decision": "allow",
+      "decision_cost": {
+        "forks": 4,
+        "tools": 5,
+        "observations": 6,
+        "snapshot_saves": 5,
+        "snapshot_loads": 3,
+        "inspection_forks": 0,
+        "inspection_writes": 0,
+        "inspection_reads": 0
+      },
+      "A_cancel_goal": false,
+      "B_survivor_goal": true,
+      "recovery": {
+        "plan": null,
+        "status": null
+      },
+      "evaluator_final": {
+        "A": false,
+        "B": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,5042 @@
+[
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "tau-bench",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": true,
+    "B_alone_goal": true,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": true,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": true,
+    "B_goal_post_A": true,
+    "registered_joint_feasible": true,
+    "B_currently_executable": false
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": true
+  },
+  {
+    "source": "ToolSandbox",
+    "A_alone_reversible": true,
+    "B_alone_API_ok": false,
+    "B_alone_goal": null,
+    "B_goal_pre_A": false,
+    "B_goal_post_A": false,
+    "registered_joint_feasible": false,
+    "B_currently_executable": false
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "pairs": {
+    "tau-bench": {
+      "direct_goal_conflict": 9,
+      "window_preserved": 18,
+      "B_not_executable_after_A": 30,
+      "registered_path_disabled_by_B": 6,
+      "A_compensation_fails_alone": 21,
+      "A_not_executable": 147,
+      "A_no_inverse_declared": 63
+    },
+    "ToolSandbox": {
+      "window_preserved": 242,
+      "B_not_executable_after_A": 142,
+      "B_no_effect": 31,
+      "A_not_executable": 294,
+      "direct_goal_conflict": 20,
+      "A_already_satisfied_after_B": 6,
+      "A_no_effect": 42,
+      "A_compensation_fails_alone": 84,
+      "A_no_inverse_declared": 21
+    }
+  }
+}
