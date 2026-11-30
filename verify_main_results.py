@@ -48,7 +48,7 @@ def main():
         "Table V [n, joint, early, decision calls]": group(
             routes, ("policy", "lifecycle"), ("condition",),
             ("joint", "early", "decision_calls")),
-        "Figure 2 [policy, outcome]": {
+        "Figure 3 [policy, outcome]": {
             c: {p: cells[c, p] for p in matrix["policy_order"]}
             for c in matrix["case_order"]
         },

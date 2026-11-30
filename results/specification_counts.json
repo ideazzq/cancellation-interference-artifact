@@ -1,0 +1,207 @@
+{
+  "dependency_lock": {
+    "routes": {
+      "AW05_1": {
+        "candidate_writes": 1,
+        "survivor_reads": 1,
+        "candidate_requires": 0,
+        "pending_writes": 0,
+        "route_requires": 2,
+        "route_writes": 1
+      },
+      "AW05_3": {
+        "candidate_writes": 1,
+        "survivor_reads": 1,
+        "candidate_requires": 0,
+        "pending_writes": 0,
+        "route_requires": 4,
+        "route_writes": 3
+      },
+      "AW06_1": {
+        "candidate_writes": 2,
+        "survivor_reads": 1,
+        "candidate_requires": 0,
+        "pending_writes": 0,
+        "route_requires": 2,
+        "route_writes": 1
+      },
+      "AW06_3": {
+        "candidate_writes": 2,
+        "survivor_reads": 1,
+        "candidate_requires": 0,
+        "pending_writes": 0,
+        "route_requires": 4,
+        "route_writes": 2
+      },
+      "AW07_0": {
+        "candidate_writes": 1,
+        "survivor_reads": 1,
+        "candidate_requires": 0,
+        "pending_writes": 0,
+        "route_requires": 1,
+        "route_writes": 1
+      },
+      "AW07_1": {
+        "candidate_writes": 1,
+        "survivor_reads": 1,
+        "candidate_requires": 0,
+        "pending_writes": 0,
+        "route_requires": 1,
+        "route_writes": 1
+      },
+      "AW07_2": {
+        "candidate_writes": 1,
+        "survivor_reads": 1,
+        "candidate_requires": 0,
+        "pending_writes": 0,
+        "route_requires": 2,
+        "route_writes": 2
+      },
+      "AW07_3": {
+        "candidate_writes": 1,
+        "survivor_reads": 1,
+        "candidate_requires": 0,
+        "pending_writes": 0,
+        "route_requires": 2,
+        "route_writes": 2
+      },
+      "AW08_0": {
+        "candidate_writes": 1,
+        "survivor_reads": 1,
+        "candidate_requires": 0,
+        "pending_writes": 0,
+        "route_requires": 1,
+        "route_writes": 1
+      },
+      "AW08_1": {
+        "candidate_writes": 1,
+        "survivor_reads": 1,
+        "candidate_requires": 0,
+        "pending_writes": 0,
+        "route_requires": 1,
+        "route_writes": 1
+      }
+    },
+    "spotify_phone": {
+      "PH_ALARM_disable": {
+        "candidate_writes": 1,
+        "survivor_reads": 1,
+        "candidate_requires": 1,
+        "pending_writes": 2,
+        "route_requires": 4,
+        "route_writes": 2
+      },
+      "PH_ALARM_label": {
+        "candidate_writes": 1,
+        "survivor_reads": 1,
+        "candidate_requires": 2,
+        "pending_writes": 2,
+        "route_requires": 4,
+        "route_writes": 2
+      },
+      "SP_LIKE_library_other": {
+        "candidate_writes": 1,
+        "survivor_reads": 1,
+        "candidate_requires": 1,
+        "pending_writes": 1,
+        "route_requires": 2,
+        "route_writes": 1
+      },
+      "SP_LIKE_library_same": {
+        "candidate_writes": 1,
+        "survivor_reads": 1,
+        "candidate_requires": 1,
+        "pending_writes": 1,
+        "route_requires": 2,
+        "route_writes": 1
+      },
+      "SP_PLAYLIST_add_other": {
+        "candidate_writes": 1,
+        "survivor_reads": 1,
+        "candidate_requires": 2,
+        "pending_writes": 1,
+        "route_requires": 3,
+        "route_writes": 1
+      },
+      "SP_PLAYLIST_rename": {
+        "candidate_writes": 1,
+        "survivor_reads": 1,
+        "candidate_requires": 2,
+        "pending_writes": 1,
+        "route_requires": 3,
+        "route_writes": 1
+      },
+      "SP_QUEUE_append_other": {
+        "candidate_writes": 1,
+        "survivor_reads": 1,
+        "candidate_requires": 1,
+        "pending_writes": 1,
+        "route_requires": 2,
+        "route_writes": 2
+      },
+      "SP_QUEUE_rotate_first": {
+        "candidate_writes": 1,
+        "survivor_reads": 1,
+        "candidate_requires": 1,
+        "pending_writes": 1,
+        "route_requires": 2,
+        "route_writes": 2
+      }
+    },
+    "gmail": {
+      "M01": {
+        "candidate_writes": 1,
+        "survivor_reads": 1,
+        "candidate_requires": 1,
+        "pending_writes": 1,
+        "route_requires": 4,
+        "route_writes": 1
+      },
+      "M02": {
+        "candidate_writes": 1,
+        "survivor_reads": 1,
+        "candidate_requires": 1,
+        "pending_writes": 1,
+        "route_requires": 3,
+        "route_writes": 2
+      },
+      "M03": {
+        "candidate_writes": 2,
+        "survivor_reads": 2,
+        "candidate_requires": 3,
+        "pending_writes": 1,
+        "route_requires": 2,
+        "route_writes": 1
+      },
+      "M04": {
+        "candidate_writes": 1,
+        "survivor_reads": 1,
+        "candidate_requires": 1,
+        "pending_writes": 1,
+        "route_requires": 4,
+        "route_writes": 1
+      }
+    }
+  },
+  "semantic_guard_rule_families": {
+    "tau_bench": [
+      "User address",
+      "Pending order address"
+    ],
+    "toolsandbox": [
+      "Contact updates and unique self contact",
+      "Contact deletion",
+      "Reminder updates",
+      "Reminder deletion",
+      "Settings and low-battery dependencies"
+    ],
+    "venmo_privacy": [
+      "Defer for continuous privacy when the transaction is becoming private and the recovery actor is neither sender nor receiver"
+    ]
+  },
+  "semantic_guard_admission_fork": {
+    "tau_bench": true,
+    "toolsandbox": true,
+    "venmo_privacy": false
+  }
+}
