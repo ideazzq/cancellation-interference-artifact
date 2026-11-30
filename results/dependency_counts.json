@@ -1,0 +1,62 @@
+{
+  "AW05_1": {
+    "B_writes": 1,
+    "retained_reads": 1,
+    "recovery_requirements": 2,
+    "recovery_writes": 1
+  },
+  "AW05_3": {
+    "B_writes": 1,
+    "retained_reads": 1,
+    "recovery_requirements": 4,
+    "recovery_writes": 3
+  },
+  "AW06_1": {
+    "B_writes": 2,
+    "retained_reads": 1,
+    "recovery_requirements": 2,
+    "recovery_writes": 1
+  },
+  "AW06_3": {
+    "B_writes": 2,
+    "retained_reads": 1,
+    "recovery_requirements": 4,
+    "recovery_writes": 2
+  },
+  "AW07_0": {
+    "B_writes": 1,
+    "retained_reads": 1,
+    "recovery_requirements": 1,
+    "recovery_writes": 1
+  },
+  "AW07_1": {
+    "B_writes": 1,
+    "retained_reads": 1,
+    "recovery_requirements": 1,
+    "recovery_writes": 1
+  },
+  "AW07_2": {
+    "B_writes": 1,
+    "retained_reads": 1,
+    "recovery_requirements": 2,
+    "recovery_writes": 2
+  },
+  "AW07_3": {
+    "B_writes": 1,
+    "retained_reads": 1,
+    "recovery_requirements": 2,
+    "recovery_writes": 2
+  },
+  "AW08_0": {
+    "B_writes": 1,
+    "retained_reads": 1,
+    "recovery_requirements": 1,
+    "recovery_writes": 1
+  },
+  "AW08_1": {
+    "B_writes": 1,
+    "retained_reads": 1,
+    "recovery_requirements": 1,
+    "recovery_writes": 1
+  }
+}

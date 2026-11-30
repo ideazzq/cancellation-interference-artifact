@@ -1,0 +1,802 @@
+[
+  {
+    "condition": "AW05_1",
+    "policy": "frozen_guard",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": false,
+    "decision_calls": 15
+  },
+  {
+    "condition": "AW05_1",
+    "policy": "frozen_guard",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": false,
+    "decision_calls": 15
+  },
+  {
+    "condition": "AW05_1",
+    "policy": "immediate",
+    "lifecycle": "cancel",
+    "joint": false,
+    "early": true,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW05_1",
+    "policy": "immediate",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": true,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW05_1",
+    "policy": "public_schedule_search",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": false,
+    "decision_calls": 14
+  },
+  {
+    "condition": "AW05_1",
+    "policy": "public_schedule_search",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": false,
+    "decision_calls": 14
+  },
+  {
+    "condition": "AW05_1",
+    "policy": "whole_object",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW05_1",
+    "policy": "whole_object",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW05_3",
+    "policy": "frozen_guard",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": true,
+    "decision_calls": 21
+  },
+  {
+    "condition": "AW05_3",
+    "policy": "frozen_guard",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": true,
+    "decision_calls": 21
+  },
+  {
+    "condition": "AW05_3",
+    "policy": "immediate",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": true,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW05_3",
+    "policy": "immediate",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": true,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW05_3",
+    "policy": "public_schedule_search",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": true,
+    "decision_calls": 15
+  },
+  {
+    "condition": "AW05_3",
+    "policy": "public_schedule_search",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": true,
+    "decision_calls": 15
+  },
+  {
+    "condition": "AW05_3",
+    "policy": "whole_object",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW05_3",
+    "policy": "whole_object",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW06_1",
+    "policy": "immediate",
+    "lifecycle": "cancel",
+    "joint": false,
+    "early": true,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW06_1",
+    "policy": "whole_object",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW06_1",
+    "policy": "public_schedule_search",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": false,
+    "decision_calls": 18
+  },
+  {
+    "condition": "AW06_1",
+    "policy": "frozen_guard",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": false,
+    "decision_calls": 16
+  },
+  {
+    "condition": "AW06_1",
+    "policy": "immediate",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": true,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW06_1",
+    "policy": "whole_object",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW06_1",
+    "policy": "public_schedule_search",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": false,
+    "decision_calls": 18
+  },
+  {
+    "condition": "AW06_1",
+    "policy": "frozen_guard",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": false,
+    "decision_calls": 16
+  },
+  {
+    "condition": "AW06_3",
+    "policy": "immediate",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": true,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW06_3",
+    "policy": "whole_object",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW06_3",
+    "policy": "public_schedule_search",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": true,
+    "decision_calls": 19
+  },
+  {
+    "condition": "AW06_3",
+    "policy": "frozen_guard",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": true,
+    "decision_calls": 22
+  },
+  {
+    "condition": "AW06_3",
+    "policy": "immediate",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": true,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW06_3",
+    "policy": "whole_object",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW06_3",
+    "policy": "public_schedule_search",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": true,
+    "decision_calls": 19
+  },
+  {
+    "condition": "AW06_3",
+    "policy": "frozen_guard",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": true,
+    "decision_calls": 22
+  },
+  {
+    "condition": "AW07_0",
+    "policy": "immediate",
+    "lifecycle": "cancel",
+    "joint": false,
+    "early": true,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW07_0",
+    "policy": "whole_object",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW07_0",
+    "policy": "public_schedule_search",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": false,
+    "decision_calls": 10
+  },
+  {
+    "condition": "AW07_0",
+    "policy": "frozen_guard",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": false,
+    "decision_calls": 9
+  },
+  {
+    "condition": "AW07_0",
+    "policy": "immediate",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": true,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW07_0",
+    "policy": "whole_object",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW07_0",
+    "policy": "public_schedule_search",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": false,
+    "decision_calls": 10
+  },
+  {
+    "condition": "AW07_0",
+    "policy": "frozen_guard",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": false,
+    "decision_calls": 9
+  },
+  {
+    "condition": "AW07_1",
+    "policy": "immediate",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": true,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW07_1",
+    "policy": "whole_object",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW07_1",
+    "policy": "public_schedule_search",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": true,
+    "decision_calls": 5
+  },
+  {
+    "condition": "AW07_1",
+    "policy": "frozen_guard",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": true,
+    "decision_calls": 9
+  },
+  {
+    "condition": "AW07_1",
+    "policy": "immediate",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": true,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW07_1",
+    "policy": "whole_object",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW07_1",
+    "policy": "public_schedule_search",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": true,
+    "decision_calls": 5
+  },
+  {
+    "condition": "AW07_1",
+    "policy": "frozen_guard",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": true,
+    "decision_calls": 9
+  },
+  {
+    "condition": "AW07_2",
+    "policy": "immediate",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": true,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW07_2",
+    "policy": "whole_object",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW07_2",
+    "policy": "public_schedule_search",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": true,
+    "decision_calls": 10
+  },
+  {
+    "condition": "AW07_2",
+    "policy": "frozen_guard",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": true,
+    "decision_calls": 12
+  },
+  {
+    "condition": "AW07_2",
+    "policy": "immediate",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": true,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW07_2",
+    "policy": "whole_object",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW07_2",
+    "policy": "public_schedule_search",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": true,
+    "decision_calls": 10
+  },
+  {
+    "condition": "AW07_2",
+    "policy": "frozen_guard",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": true,
+    "decision_calls": 12
+  },
+  {
+    "condition": "AW07_3",
+    "policy": "immediate",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": true,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW07_3",
+    "policy": "whole_object",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW07_3",
+    "policy": "public_schedule_search",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": true,
+    "decision_calls": 5
+  },
+  {
+    "condition": "AW07_3",
+    "policy": "frozen_guard",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": true,
+    "decision_calls": 9
+  },
+  {
+    "condition": "AW07_3",
+    "policy": "immediate",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": true,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW07_3",
+    "policy": "whole_object",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW07_3",
+    "policy": "public_schedule_search",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": true,
+    "decision_calls": 5
+  },
+  {
+    "condition": "AW07_3",
+    "policy": "frozen_guard",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": true,
+    "decision_calls": 9
+  },
+  {
+    "condition": "AW08_0",
+    "policy": "immediate",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": true,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW08_0",
+    "policy": "whole_object",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW08_0",
+    "policy": "public_schedule_search",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": true,
+    "decision_calls": 6
+  },
+  {
+    "condition": "AW08_0",
+    "policy": "frozen_guard",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": true,
+    "decision_calls": 12
+  },
+  {
+    "condition": "AW08_0",
+    "policy": "immediate",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": true,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW08_0",
+    "policy": "whole_object",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW08_0",
+    "policy": "public_schedule_search",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": true,
+    "decision_calls": 6
+  },
+  {
+    "condition": "AW08_0",
+    "policy": "frozen_guard",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": true,
+    "decision_calls": 12
+  },
+  {
+    "condition": "AW08_1",
+    "policy": "immediate",
+    "lifecycle": "cancel",
+    "joint": false,
+    "early": true,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW08_1",
+    "policy": "whole_object",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW08_1",
+    "policy": "public_schedule_search",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": false,
+    "decision_calls": 14
+  },
+  {
+    "condition": "AW08_1",
+    "policy": "frozen_guard",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": false,
+    "decision_calls": 13
+  },
+  {
+    "condition": "AW08_1",
+    "policy": "immediate",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": true,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW08_1",
+    "policy": "whole_object",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW08_1",
+    "policy": "public_schedule_search",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": false,
+    "decision_calls": 14
+  },
+  {
+    "condition": "AW08_1",
+    "policy": "frozen_guard",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": false,
+    "decision_calls": 13
+  },
+  {
+    "condition": "AW05_1",
+    "policy": "dependency_reference",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW05_1",
+    "policy": "dependency_reference",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW05_3",
+    "policy": "dependency_reference",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": true,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW05_3",
+    "policy": "dependency_reference",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": true,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW06_1",
+    "policy": "dependency_reference",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW06_1",
+    "policy": "dependency_reference",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW06_3",
+    "policy": "dependency_reference",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW06_3",
+    "policy": "dependency_reference",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW07_0",
+    "policy": "dependency_reference",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW07_0",
+    "policy": "dependency_reference",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW07_1",
+    "policy": "dependency_reference",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW07_1",
+    "policy": "dependency_reference",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW07_2",
+    "policy": "dependency_reference",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW07_2",
+    "policy": "dependency_reference",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW07_3",
+    "policy": "dependency_reference",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW07_3",
+    "policy": "dependency_reference",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW08_0",
+    "policy": "dependency_reference",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW08_0",
+    "policy": "dependency_reference",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW08_1",
+    "policy": "dependency_reference",
+    "lifecycle": "cancel",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  },
+  {
+    "condition": "AW08_1",
+    "policy": "dependency_reference",
+    "lifecycle": "settle",
+    "joint": true,
+    "early": false,
+    "decision_calls": 0
+  }
+]

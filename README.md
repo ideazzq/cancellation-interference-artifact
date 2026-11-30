@@ -10,11 +10,15 @@ Run these commands from the repository root using Python 3.10 or later. The scri
 python recompute_tables.py
 python summarize_stage_ablation.py results/appworld_stage_ablation.json
 python task_ordering_example.py
+python verify_main_results.py
 ```
 
 - **Table II, sequential screening.** The first command produces the sequence 1,176, 504, 333, 312, 292, 268, and 265. The pair-level screening records retain the source and the gate outcomes.
 - **Table VI, retention information at admission and recovery.** The second command summarizes 80 cancellation executions: ten conditions, four information settings, and two policies. The first command supplies the matched `unknown/unknown` row under the `missing_unknown` view. The 80 executions include the two matched settings rerun with the same inputs. Treat the ten conditions as the units of comparison.
-- **Fig. 3, task ordering.** The third command evaluates the three recovery routes in the paper's list example with an independent in-memory list. It shows how the same recovered list can pass the presence check and fail the first-position check.
+- **Fig. 1, task ordering.** The third command evaluates the paper's list example with an independent in-memory list. It shows how the same recovered list can pass the presence check and fail the first-position check. This example was Fig. 3 in the first manuscript.
+- **Tables III–V and Fig. 2.** The fourth command aggregates the catalogue, privacy, and route policy records and checks every plotted cancellation outcome. The records use opaque catalogue IDs and include no benchmark arguments, state, or trajectories.
+
+Table I describes the study design. Its screened totals follow from the screening command and the cohort counts from the policy tables. The fourth command also counts static dependency entries by condition. These counts measure recorded annotation entries, not author time.
 
 | Admission | Recovery | Joint | Early | Early + joint |
 | --- | --- | ---: | ---: | ---: |

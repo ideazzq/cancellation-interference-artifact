@@ -1,0 +1,382 @@
+{
+  "case_order": [
+    "AW05_1",
+    "AW05_3",
+    "AW06_1",
+    "AW06_3",
+    "AW07_0",
+    "AW07_2",
+    "AW07_1",
+    "AW07_3",
+    "AW08_0",
+    "AW08_1"
+  ],
+  "policy_order": [
+    "immediate",
+    "whole_object",
+    "public_schedule_search",
+    "frozen_guard"
+  ],
+  "cells": [
+    {
+      "case_id": "AW05_1",
+      "condition": "Attachment: source changed",
+      "recovery": "Path inverse",
+      "policy": "immediate",
+      "joint": false,
+      "early_B": true,
+      "outcome": "failure"
+    },
+    {
+      "case_id": "AW05_1",
+      "condition": "Attachment: source changed",
+      "recovery": "Path inverse",
+      "policy": "whole_object",
+      "joint": true,
+      "early_B": false,
+      "outcome": "deferred_success"
+    },
+    {
+      "case_id": "AW05_1",
+      "condition": "Attachment: source changed",
+      "recovery": "Path inverse",
+      "policy": "public_schedule_search",
+      "joint": true,
+      "early_B": false,
+      "outcome": "deferred_success"
+    },
+    {
+      "case_id": "AW05_1",
+      "condition": "Attachment: source changed",
+      "recovery": "Path inverse",
+      "policy": "frozen_guard",
+      "joint": true,
+      "early_B": false,
+      "outcome": "deferred_success"
+    },
+    {
+      "case_id": "AW05_3",
+      "condition": "Attachment: source changed",
+      "recovery": "Captured copy",
+      "policy": "immediate",
+      "joint": true,
+      "early_B": true,
+      "outcome": "early_success"
+    },
+    {
+      "case_id": "AW05_3",
+      "condition": "Attachment: source changed",
+      "recovery": "Captured copy",
+      "policy": "whole_object",
+      "joint": true,
+      "early_B": false,
+      "outcome": "deferred_success"
+    },
+    {
+      "case_id": "AW05_3",
+      "condition": "Attachment: source changed",
+      "recovery": "Captured copy",
+      "policy": "public_schedule_search",
+      "joint": true,
+      "early_B": true,
+      "outcome": "early_success"
+    },
+    {
+      "case_id": "AW05_3",
+      "condition": "Attachment: source changed",
+      "recovery": "Captured copy",
+      "policy": "frozen_guard",
+      "joint": true,
+      "early_B": true,
+      "outcome": "early_success"
+    },
+    {
+      "case_id": "AW06_1",
+      "condition": "Allocation: total 120",
+      "recovery": "Fixed amounts",
+      "policy": "immediate",
+      "joint": false,
+      "early_B": true,
+      "outcome": "failure"
+    },
+    {
+      "case_id": "AW06_1",
+      "condition": "Allocation: total 120",
+      "recovery": "Fixed amounts",
+      "policy": "whole_object",
+      "joint": true,
+      "early_B": false,
+      "outcome": "deferred_success"
+    },
+    {
+      "case_id": "AW06_1",
+      "condition": "Allocation: total 120",
+      "recovery": "Fixed amounts",
+      "policy": "public_schedule_search",
+      "joint": true,
+      "early_B": false,
+      "outcome": "deferred_success"
+    },
+    {
+      "case_id": "AW06_1",
+      "condition": "Allocation: total 120",
+      "recovery": "Fixed amounts",
+      "policy": "frozen_guard",
+      "joint": true,
+      "early_B": false,
+      "outcome": "deferred_success"
+    },
+    {
+      "case_id": "AW06_3",
+      "condition": "Allocation: total 120",
+      "recovery": "Relative shares",
+      "policy": "immediate",
+      "joint": true,
+      "early_B": true,
+      "outcome": "early_success"
+    },
+    {
+      "case_id": "AW06_3",
+      "condition": "Allocation: total 120",
+      "recovery": "Relative shares",
+      "policy": "whole_object",
+      "joint": true,
+      "early_B": false,
+      "outcome": "deferred_success"
+    },
+    {
+      "case_id": "AW06_3",
+      "condition": "Allocation: total 120",
+      "recovery": "Relative shares",
+      "policy": "public_schedule_search",
+      "joint": true,
+      "early_B": true,
+      "outcome": "early_success"
+    },
+    {
+      "case_id": "AW06_3",
+      "condition": "Allocation: total 120",
+      "recovery": "Relative shares",
+      "policy": "frozen_guard",
+      "joint": true,
+      "early_B": true,
+      "outcome": "early_success"
+    },
+    {
+      "case_id": "AW07_0",
+      "condition": "Order: insert first",
+      "recovery": "Fixed index",
+      "policy": "immediate",
+      "joint": false,
+      "early_B": true,
+      "outcome": "failure"
+    },
+    {
+      "case_id": "AW07_0",
+      "condition": "Order: insert first",
+      "recovery": "Fixed index",
+      "policy": "whole_object",
+      "joint": true,
+      "early_B": false,
+      "outcome": "deferred_success"
+    },
+    {
+      "case_id": "AW07_0",
+      "condition": "Order: insert first",
+      "recovery": "Fixed index",
+      "policy": "public_schedule_search",
+      "joint": true,
+      "early_B": false,
+      "outcome": "deferred_success"
+    },
+    {
+      "case_id": "AW07_0",
+      "condition": "Order: insert first",
+      "recovery": "Fixed index",
+      "policy": "frozen_guard",
+      "joint": true,
+      "early_B": false,
+      "outcome": "deferred_success"
+    },
+    {
+      "case_id": "AW07_2",
+      "condition": "Order: insert first",
+      "recovery": "Relative order",
+      "policy": "immediate",
+      "joint": true,
+      "early_B": true,
+      "outcome": "early_success"
+    },
+    {
+      "case_id": "AW07_2",
+      "condition": "Order: insert first",
+      "recovery": "Relative order",
+      "policy": "whole_object",
+      "joint": true,
+      "early_B": false,
+      "outcome": "deferred_success"
+    },
+    {
+      "case_id": "AW07_2",
+      "condition": "Order: insert first",
+      "recovery": "Relative order",
+      "policy": "public_schedule_search",
+      "joint": true,
+      "early_B": true,
+      "outcome": "early_success"
+    },
+    {
+      "case_id": "AW07_2",
+      "condition": "Order: insert first",
+      "recovery": "Relative order",
+      "policy": "frozen_guard",
+      "joint": true,
+      "early_B": true,
+      "outcome": "early_success"
+    },
+    {
+      "case_id": "AW07_1",
+      "condition": "Order: insert last",
+      "recovery": "Fixed index",
+      "policy": "immediate",
+      "joint": true,
+      "early_B": true,
+      "outcome": "early_success"
+    },
+    {
+      "case_id": "AW07_1",
+      "condition": "Order: insert last",
+      "recovery": "Fixed index",
+      "policy": "whole_object",
+      "joint": true,
+      "early_B": false,
+      "outcome": "deferred_success"
+    },
+    {
+      "case_id": "AW07_1",
+      "condition": "Order: insert last",
+      "recovery": "Fixed index",
+      "policy": "public_schedule_search",
+      "joint": true,
+      "early_B": true,
+      "outcome": "early_success"
+    },
+    {
+      "case_id": "AW07_1",
+      "condition": "Order: insert last",
+      "recovery": "Fixed index",
+      "policy": "frozen_guard",
+      "joint": true,
+      "early_B": true,
+      "outcome": "early_success"
+    },
+    {
+      "case_id": "AW07_3",
+      "condition": "Order: insert last",
+      "recovery": "Relative order",
+      "policy": "immediate",
+      "joint": true,
+      "early_B": true,
+      "outcome": "early_success"
+    },
+    {
+      "case_id": "AW07_3",
+      "condition": "Order: insert last",
+      "recovery": "Relative order",
+      "policy": "whole_object",
+      "joint": true,
+      "early_B": false,
+      "outcome": "deferred_success"
+    },
+    {
+      "case_id": "AW07_3",
+      "condition": "Order: insert last",
+      "recovery": "Relative order",
+      "policy": "public_schedule_search",
+      "joint": true,
+      "early_B": true,
+      "outcome": "early_success"
+    },
+    {
+      "case_id": "AW07_3",
+      "condition": "Order: insert last",
+      "recovery": "Relative order",
+      "policy": "frozen_guard",
+      "joint": true,
+      "early_B": true,
+      "outcome": "early_success"
+    },
+    {
+      "case_id": "AW08_0",
+      "condition": "Archive: new item active",
+      "recovery": "Bulk restore",
+      "policy": "immediate",
+      "joint": true,
+      "early_B": true,
+      "outcome": "early_success"
+    },
+    {
+      "case_id": "AW08_0",
+      "condition": "Archive: new item active",
+      "recovery": "Bulk restore",
+      "policy": "whole_object",
+      "joint": true,
+      "early_B": false,
+      "outcome": "deferred_success"
+    },
+    {
+      "case_id": "AW08_0",
+      "condition": "Archive: new item active",
+      "recovery": "Bulk restore",
+      "policy": "public_schedule_search",
+      "joint": true,
+      "early_B": true,
+      "outcome": "early_success"
+    },
+    {
+      "case_id": "AW08_0",
+      "condition": "Archive: new item active",
+      "recovery": "Bulk restore",
+      "policy": "frozen_guard",
+      "joint": true,
+      "early_B": true,
+      "outcome": "early_success"
+    },
+    {
+      "case_id": "AW08_1",
+      "condition": "Archive: new item archived",
+      "recovery": "Bulk restore",
+      "policy": "immediate",
+      "joint": false,
+      "early_B": true,
+      "outcome": "failure"
+    },
+    {
+      "case_id": "AW08_1",
+      "condition": "Archive: new item archived",
+      "recovery": "Bulk restore",
+      "policy": "whole_object",
+      "joint": true,
+      "early_B": false,
+      "outcome": "deferred_success"
+    },
+    {
+      "case_id": "AW08_1",
+      "condition": "Archive: new item archived",
+      "recovery": "Bulk restore",
+      "policy": "public_schedule_search",
+      "joint": true,
+      "early_B": false,
+      "outcome": "deferred_success"
+    },
+    {
+      "case_id": "AW08_1",
+      "condition": "Archive: new item archived",
+      "recovery": "Bulk restore",
+      "policy": "frozen_guard",
+      "joint": true,
+      "early_B": false,
+      "outcome": "deferred_success"
+    }
+  ]
+}

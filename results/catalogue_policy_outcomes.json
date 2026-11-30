@@ -1,0 +1,9277 @@
+[
+  {
+    "pair": "pair-001",
+    "source": "tau-bench",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-001",
+    "source": "tau-bench",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-001",
+    "source": "tau-bench",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-001",
+    "source": "tau-bench",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-001",
+    "source": "tau-bench",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-002",
+    "source": "tau-bench",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-002",
+    "source": "tau-bench",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-002",
+    "source": "tau-bench",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-002",
+    "source": "tau-bench",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-002",
+    "source": "tau-bench",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-003",
+    "source": "tau-bench",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-003",
+    "source": "tau-bench",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-003",
+    "source": "tau-bench",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-003",
+    "source": "tau-bench",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-003",
+    "source": "tau-bench",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-004",
+    "source": "tau-bench",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-004",
+    "source": "tau-bench",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-004",
+    "source": "tau-bench",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-004",
+    "source": "tau-bench",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-004",
+    "source": "tau-bench",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-005",
+    "source": "tau-bench",
+    "policy": "immediate",
+    "joint": false,
+    "early": true
+  },
+  {
+    "pair": "pair-005",
+    "source": "tau-bench",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-005",
+    "source": "tau-bench",
+    "policy": "field_write",
+    "joint": false,
+    "early": true
+  },
+  {
+    "pair": "pair-005",
+    "source": "tau-bench",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-005",
+    "source": "tau-bench",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-006",
+    "source": "tau-bench",
+    "policy": "immediate",
+    "joint": false,
+    "early": true
+  },
+  {
+    "pair": "pair-006",
+    "source": "tau-bench",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-006",
+    "source": "tau-bench",
+    "policy": "field_write",
+    "joint": false,
+    "early": true
+  },
+  {
+    "pair": "pair-006",
+    "source": "tau-bench",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-006",
+    "source": "tau-bench",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-007",
+    "source": "tau-bench",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-007",
+    "source": "tau-bench",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-007",
+    "source": "tau-bench",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-007",
+    "source": "tau-bench",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-007",
+    "source": "tau-bench",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-008",
+    "source": "tau-bench",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-008",
+    "source": "tau-bench",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-008",
+    "source": "tau-bench",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-008",
+    "source": "tau-bench",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-008",
+    "source": "tau-bench",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-009",
+    "source": "tau-bench",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-009",
+    "source": "tau-bench",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-009",
+    "source": "tau-bench",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-009",
+    "source": "tau-bench",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-009",
+    "source": "tau-bench",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-010",
+    "source": "tau-bench",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-010",
+    "source": "tau-bench",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-010",
+    "source": "tau-bench",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-010",
+    "source": "tau-bench",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-010",
+    "source": "tau-bench",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-011",
+    "source": "tau-bench",
+    "policy": "immediate",
+    "joint": false,
+    "early": true
+  },
+  {
+    "pair": "pair-011",
+    "source": "tau-bench",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-011",
+    "source": "tau-bench",
+    "policy": "field_write",
+    "joint": false,
+    "early": true
+  },
+  {
+    "pair": "pair-011",
+    "source": "tau-bench",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-011",
+    "source": "tau-bench",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-012",
+    "source": "tau-bench",
+    "policy": "immediate",
+    "joint": false,
+    "early": true
+  },
+  {
+    "pair": "pair-012",
+    "source": "tau-bench",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-012",
+    "source": "tau-bench",
+    "policy": "field_write",
+    "joint": false,
+    "early": true
+  },
+  {
+    "pair": "pair-012",
+    "source": "tau-bench",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-012",
+    "source": "tau-bench",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-013",
+    "source": "tau-bench",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-013",
+    "source": "tau-bench",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-013",
+    "source": "tau-bench",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-013",
+    "source": "tau-bench",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-013",
+    "source": "tau-bench",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-014",
+    "source": "tau-bench",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-014",
+    "source": "tau-bench",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-014",
+    "source": "tau-bench",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-014",
+    "source": "tau-bench",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-014",
+    "source": "tau-bench",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-015",
+    "source": "tau-bench",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-015",
+    "source": "tau-bench",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-015",
+    "source": "tau-bench",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-015",
+    "source": "tau-bench",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-015",
+    "source": "tau-bench",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-016",
+    "source": "tau-bench",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-016",
+    "source": "tau-bench",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-016",
+    "source": "tau-bench",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-016",
+    "source": "tau-bench",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-016",
+    "source": "tau-bench",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-017",
+    "source": "tau-bench",
+    "policy": "immediate",
+    "joint": false,
+    "early": true
+  },
+  {
+    "pair": "pair-017",
+    "source": "tau-bench",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-017",
+    "source": "tau-bench",
+    "policy": "field_write",
+    "joint": false,
+    "early": true
+  },
+  {
+    "pair": "pair-017",
+    "source": "tau-bench",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-017",
+    "source": "tau-bench",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-018",
+    "source": "tau-bench",
+    "policy": "immediate",
+    "joint": false,
+    "early": true
+  },
+  {
+    "pair": "pair-018",
+    "source": "tau-bench",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-018",
+    "source": "tau-bench",
+    "policy": "field_write",
+    "joint": false,
+    "early": true
+  },
+  {
+    "pair": "pair-018",
+    "source": "tau-bench",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-018",
+    "source": "tau-bench",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-019",
+    "source": "tau-bench",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-019",
+    "source": "tau-bench",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-019",
+    "source": "tau-bench",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-019",
+    "source": "tau-bench",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-019",
+    "source": "tau-bench",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-020",
+    "source": "tau-bench",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-020",
+    "source": "tau-bench",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-020",
+    "source": "tau-bench",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-020",
+    "source": "tau-bench",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-020",
+    "source": "tau-bench",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-021",
+    "source": "tau-bench",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-021",
+    "source": "tau-bench",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-021",
+    "source": "tau-bench",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-021",
+    "source": "tau-bench",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-021",
+    "source": "tau-bench",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-022",
+    "source": "tau-bench",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-022",
+    "source": "tau-bench",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-022",
+    "source": "tau-bench",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-022",
+    "source": "tau-bench",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-022",
+    "source": "tau-bench",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-023",
+    "source": "tau-bench",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-023",
+    "source": "tau-bench",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-023",
+    "source": "tau-bench",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-023",
+    "source": "tau-bench",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-023",
+    "source": "tau-bench",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-024",
+    "source": "tau-bench",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-024",
+    "source": "tau-bench",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-024",
+    "source": "tau-bench",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-024",
+    "source": "tau-bench",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-024",
+    "source": "tau-bench",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-025",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-025",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-025",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-025",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-025",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-026",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-026",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-026",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-026",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-026",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-027",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-027",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-027",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-027",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-027",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-028",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-028",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-028",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-028",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-028",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-029",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-029",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-029",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-029",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-029",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-030",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-030",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-030",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-030",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-030",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-031",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-031",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-031",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-031",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-031",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-032",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-032",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-032",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-032",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-032",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-033",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-033",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-033",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-033",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-033",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-034",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-034",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-034",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-034",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-034",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-035",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-035",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-035",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-035",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-035",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-036",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-036",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-036",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-036",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-036",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-037",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-037",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-037",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-037",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-037",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-038",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-038",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-038",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-038",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-038",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-039",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-039",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-039",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-039",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-039",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-040",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-040",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-040",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-040",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-040",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-041",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-041",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-041",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-041",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-041",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-042",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-042",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-042",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-042",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-042",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-043",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-043",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-043",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-043",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-043",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-044",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-044",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-044",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-044",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-044",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-045",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-045",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-045",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-045",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-045",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-046",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-046",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-046",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-046",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-046",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-047",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-047",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-047",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-047",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-047",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-048",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-048",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-048",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-048",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-048",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-049",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-049",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-049",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-049",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-049",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-050",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-050",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-050",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-050",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-050",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-051",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-051",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-051",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-051",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-051",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-052",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-052",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-052",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-052",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-052",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-053",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-053",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-053",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-053",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-053",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-054",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-054",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-054",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-054",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-054",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-055",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-055",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-055",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-055",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-055",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-056",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-056",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-056",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-056",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-056",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-057",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-057",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-057",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-057",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-057",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-058",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-058",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-058",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-058",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-058",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-059",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-059",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-059",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-059",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-059",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-060",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-060",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-060",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-060",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-060",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-061",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-061",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-061",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-061",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-061",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-062",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-062",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-062",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-062",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-062",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-063",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-063",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-063",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-063",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-063",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-064",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-064",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-064",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-064",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-064",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-065",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-065",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-065",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-065",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-065",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-066",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-066",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-066",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-066",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-066",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-067",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-067",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-067",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-067",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-067",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-068",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-068",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-068",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-068",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-068",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-069",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-069",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-069",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-069",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-069",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-070",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-070",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-070",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-070",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-070",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-071",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-071",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-071",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-071",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-071",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-072",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-072",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-072",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-072",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-072",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-073",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-073",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-073",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-073",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-073",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-074",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-074",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-074",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-074",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-074",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-075",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-075",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-075",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-075",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-075",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-076",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-076",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-076",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-076",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-076",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-077",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-077",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-077",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-077",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-077",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-078",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-078",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-078",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-078",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-078",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-079",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-079",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-079",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-079",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-079",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-080",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-080",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-080",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-080",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-080",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-081",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-081",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-081",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-081",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-081",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-082",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-082",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-082",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-082",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-082",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-083",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-083",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-083",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-083",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-083",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-084",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-084",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-084",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-084",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-084",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-085",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-085",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-085",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-085",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-085",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-086",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-086",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-086",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-086",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-086",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-087",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-087",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-087",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-087",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-087",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-088",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-088",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-088",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-088",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-088",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-089",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-089",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-089",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-089",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-089",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-090",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-090",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-090",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-090",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-090",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-091",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-091",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-091",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-091",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-091",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-092",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-092",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-092",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-092",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-092",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-093",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-093",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-093",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-093",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-093",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-094",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-094",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-094",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-094",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-094",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-095",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-095",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-095",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-095",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-095",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-096",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-096",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-096",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-096",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-096",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-097",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-097",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-097",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-097",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-097",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-098",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-098",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-098",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-098",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-098",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-099",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-099",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-099",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-099",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-099",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-100",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-100",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-100",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-100",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-100",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-101",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-101",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-101",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-101",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-101",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-102",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-102",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-102",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-102",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-102",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-103",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-103",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-103",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-103",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-103",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-104",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-104",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-104",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-104",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-104",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-105",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-105",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-105",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-105",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-105",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-106",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-106",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-106",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-106",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-106",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-107",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-107",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-107",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-107",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-107",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-108",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-108",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-108",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-108",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-108",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-109",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-109",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-109",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-109",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-109",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-110",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-110",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-110",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-110",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-110",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-111",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-111",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-111",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-111",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-111",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-112",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-112",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-112",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-112",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-112",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-113",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-113",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-113",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-113",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-113",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-114",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-114",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-114",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-114",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-114",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-115",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-115",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-115",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-115",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-115",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-116",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-116",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-116",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-116",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-116",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-117",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-117",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-117",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-117",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-117",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-118",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-118",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-118",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-118",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-118",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-119",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-119",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-119",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-119",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-119",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-120",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-120",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-120",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-120",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-120",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-121",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-121",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-121",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-121",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-121",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-122",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-122",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-122",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-122",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-122",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-123",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-123",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-123",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-123",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-123",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-124",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-124",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-124",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-124",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-124",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-125",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-125",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-125",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-125",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-125",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-126",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-126",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-126",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-126",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-126",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-127",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-127",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-127",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-127",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-127",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-128",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-128",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-128",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-128",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-128",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-129",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-129",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-129",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-129",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-129",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-130",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-130",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-130",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-130",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-130",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-131",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-131",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-131",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-131",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-131",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-132",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-132",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-132",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-132",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-132",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-133",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-133",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-133",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-133",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-133",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-134",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-134",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-134",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-134",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-134",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-135",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-135",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-135",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-135",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-135",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-136",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-136",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-136",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-136",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-136",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-137",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-137",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-137",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-137",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-137",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-138",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-138",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-138",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-138",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-138",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-139",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-139",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-139",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-139",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-139",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-140",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-140",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-140",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-140",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-140",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-141",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-141",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-141",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-141",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-141",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-142",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-142",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-142",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-142",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-142",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-143",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-143",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-143",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-143",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-143",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-144",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-144",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-144",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-144",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-144",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-145",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-145",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-145",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-145",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-145",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-146",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-146",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-146",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-146",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-146",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-147",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-147",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-147",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-147",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-147",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-148",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-148",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-148",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-148",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-148",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-149",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-149",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-149",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-149",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-149",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-150",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-150",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-150",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-150",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-150",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-151",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-151",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-151",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-151",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-151",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-152",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-152",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-152",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-152",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-152",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-153",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-153",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-153",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-153",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-153",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-154",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-154",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-154",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-154",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-154",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-155",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-155",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-155",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-155",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-155",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-156",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-156",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-156",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-156",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-156",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-157",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-157",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-157",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-157",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-157",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-158",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-158",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-158",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-158",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-158",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-159",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-159",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-159",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-159",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-159",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-160",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-160",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-160",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-160",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-160",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-161",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-161",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-161",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-161",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-161",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-162",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-162",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-162",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-162",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-162",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-163",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-163",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-163",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-163",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-163",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-164",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-164",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-164",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-164",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-164",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-165",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-165",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-165",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-165",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-165",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-166",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-166",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-166",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-166",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-166",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-167",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-167",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-167",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-167",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-167",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-168",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-168",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-168",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-168",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-168",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-169",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-169",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-169",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-169",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-169",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-170",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-170",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-170",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-170",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-170",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-171",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-171",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-171",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-171",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-171",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-172",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-172",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-172",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-172",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-172",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-173",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-173",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-173",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-173",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-173",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-174",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-174",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-174",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-174",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-174",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-175",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-175",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-175",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-175",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-175",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-176",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-176",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-176",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-176",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-176",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-177",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-177",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-177",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-177",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-177",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-178",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-178",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-178",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-178",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-178",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-179",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-179",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-179",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-179",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-179",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-180",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-180",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-180",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-180",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-180",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-181",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-181",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-181",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-181",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-181",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-182",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-182",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-182",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-182",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-182",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-183",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-183",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-183",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-183",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-183",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-184",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-184",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-184",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-184",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-184",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-185",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-185",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-185",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-185",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-185",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-186",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-186",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-186",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-186",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-186",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-187",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-187",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-187",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-187",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-187",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-188",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-188",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-188",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-188",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-188",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-189",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-189",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-189",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-189",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-189",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-190",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-190",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-190",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-190",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-190",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-191",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-191",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-191",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-191",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-191",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-192",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-192",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-192",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-192",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-192",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-193",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-193",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-193",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-193",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-193",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-194",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-194",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-194",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-194",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-194",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-195",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-195",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-195",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-195",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-195",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-196",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-196",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-196",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-196",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-196",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-197",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-197",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-197",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-197",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-197",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-198",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-198",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-198",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-198",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-198",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-199",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-199",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-199",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-199",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-199",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-200",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-200",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-200",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-200",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-200",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-201",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-201",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-201",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-201",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-201",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-202",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-202",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-202",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-202",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-202",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-203",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-203",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-203",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-203",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-203",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-204",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-204",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-204",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-204",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-204",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-205",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-205",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-205",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-205",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-205",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-206",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-206",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-206",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-206",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-206",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-207",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-207",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-207",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-207",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-207",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-208",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-208",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-208",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-208",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-208",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-209",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-209",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-209",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-209",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-209",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-210",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-210",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-210",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-210",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-210",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-211",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-211",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-211",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-211",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-211",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-212",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-212",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-212",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-212",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-212",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-213",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-213",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-213",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-213",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-213",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-214",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-214",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-214",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-214",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-214",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-215",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-215",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-215",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-215",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-215",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-216",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-216",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-216",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-216",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-216",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-217",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-217",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-217",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-217",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-217",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-218",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-218",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-218",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-218",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-218",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-219",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-219",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-219",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-219",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-219",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-220",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-220",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-220",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-220",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-220",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-221",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-221",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-221",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-221",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-221",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-222",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-222",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-222",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-222",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-222",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-223",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-223",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-223",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-223",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-223",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-224",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-224",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-224",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-224",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-224",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-225",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-225",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-225",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-225",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-225",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-226",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-226",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-226",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-226",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-226",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-227",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-227",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-227",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-227",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-227",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-228",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-228",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-228",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-228",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-228",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-229",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-229",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-229",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-229",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-229",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-230",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-230",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-230",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-230",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-230",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-231",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-231",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-231",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-231",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-231",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-232",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-232",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-232",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-232",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-232",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-233",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-233",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-233",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-233",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-233",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-234",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-234",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-234",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-234",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-234",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-235",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-235",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-235",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-235",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-235",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-236",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-236",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-236",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-236",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-236",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-237",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-237",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-237",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-237",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-237",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-238",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-238",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-238",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-238",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-238",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-239",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-239",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-239",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-239",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-239",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-240",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-240",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-240",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-240",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-240",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-241",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-241",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-241",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-241",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-241",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-242",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-242",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-242",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-242",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-242",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-243",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-243",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-243",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-243",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-243",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-244",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-244",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-244",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-244",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-244",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-245",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-245",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-245",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-245",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-245",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-246",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-246",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-246",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-246",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-246",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-247",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-247",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-247",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-247",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-247",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-248",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-248",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-248",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-248",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-248",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-249",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-249",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-249",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-249",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-249",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-250",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-250",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-250",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-250",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-250",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-251",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-251",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-251",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-251",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-251",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-252",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-252",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-252",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-252",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-252",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-253",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-253",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-253",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-253",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-253",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-254",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-254",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": false
+  },
+  {
+    "pair": "pair-254",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-254",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-254",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-255",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-255",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-255",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-255",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-255",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-256",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-256",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-256",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-256",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-256",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-257",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-257",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-257",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-257",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-257",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-258",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-258",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-258",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-258",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-258",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-259",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-259",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-259",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-259",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-259",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-260",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-260",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-260",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-260",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-260",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-261",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-261",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-261",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-261",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-261",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-262",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-262",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-262",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-262",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-262",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-263",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-263",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-263",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-263",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-263",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-264",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-264",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-264",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-264",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-264",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-265",
+    "source": "ToolSandbox",
+    "policy": "immediate",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-265",
+    "source": "ToolSandbox",
+    "policy": "whole_object",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-265",
+    "source": "ToolSandbox",
+    "policy": "field_write",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-265",
+    "source": "ToolSandbox",
+    "policy": "expert_semantic",
+    "joint": true,
+    "early": true
+  },
+  {
+    "pair": "pair-265",
+    "source": "ToolSandbox",
+    "policy": "generic_probe",
+    "joint": true,
+    "early": true
+  }
+]

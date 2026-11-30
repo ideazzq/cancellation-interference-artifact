@@ -1,0 +1,506 @@
+[
+  {
+    "condition": "privacy-3",
+    "policy": "immediate_menu",
+    "lifecycle": "cancel",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 24
+  },
+  {
+    "condition": "privacy-3",
+    "policy": "whole_object",
+    "lifecycle": "cancel",
+    "joint": true,
+    "endpoint": true,
+    "early": false,
+    "native_calls": 10
+  },
+  {
+    "condition": "privacy-3",
+    "policy": "field_restore",
+    "lifecycle": "cancel",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 25
+  },
+  {
+    "condition": "privacy-3",
+    "policy": "expert_condition",
+    "lifecycle": "cancel",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 25
+  },
+  {
+    "condition": "privacy-3",
+    "policy": "frozen_terminal_guard",
+    "lifecycle": "cancel",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 46
+  },
+  {
+    "condition": "privacy-3",
+    "policy": "trace_guard",
+    "lifecycle": "cancel",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 46
+  },
+  {
+    "condition": "privacy-3",
+    "policy": "strong_simulation",
+    "lifecycle": "cancel",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 40
+  },
+  {
+    "condition": "privacy-3",
+    "policy": "immediate_menu",
+    "lifecycle": "settle",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 4
+  },
+  {
+    "condition": "privacy-3",
+    "policy": "whole_object",
+    "lifecycle": "settle",
+    "joint": true,
+    "endpoint": true,
+    "early": false,
+    "native_calls": 4
+  },
+  {
+    "condition": "privacy-3",
+    "policy": "field_restore",
+    "lifecycle": "settle",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 5
+  },
+  {
+    "condition": "privacy-3",
+    "policy": "expert_condition",
+    "lifecycle": "settle",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 5
+  },
+  {
+    "condition": "privacy-3",
+    "policy": "frozen_terminal_guard",
+    "lifecycle": "settle",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 25
+  },
+  {
+    "condition": "privacy-3",
+    "policy": "trace_guard",
+    "lifecycle": "settle",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 25
+  },
+  {
+    "condition": "privacy-3",
+    "policy": "strong_simulation",
+    "lifecycle": "settle",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 20
+  },
+  {
+    "condition": "privacy-1",
+    "policy": "immediate_menu",
+    "lifecycle": "cancel",
+    "joint": false,
+    "endpoint": false,
+    "early": true,
+    "native_calls": 16
+  },
+  {
+    "condition": "privacy-1",
+    "policy": "whole_object",
+    "lifecycle": "cancel",
+    "joint": true,
+    "endpoint": true,
+    "early": false,
+    "native_calls": 10
+  },
+  {
+    "condition": "privacy-1",
+    "policy": "field_restore",
+    "lifecycle": "cancel",
+    "joint": false,
+    "endpoint": false,
+    "early": true,
+    "native_calls": 17
+  },
+  {
+    "condition": "privacy-1",
+    "policy": "expert_condition",
+    "lifecycle": "cancel",
+    "joint": true,
+    "endpoint": true,
+    "early": false,
+    "native_calls": 11
+  },
+  {
+    "condition": "privacy-1",
+    "policy": "frozen_terminal_guard",
+    "lifecycle": "cancel",
+    "joint": false,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 46
+  },
+  {
+    "condition": "privacy-1",
+    "policy": "trace_guard",
+    "lifecycle": "cancel",
+    "joint": true,
+    "endpoint": true,
+    "early": false,
+    "native_calls": 32
+  },
+  {
+    "condition": "privacy-1",
+    "policy": "strong_simulation",
+    "lifecycle": "cancel",
+    "joint": true,
+    "endpoint": true,
+    "early": false,
+    "native_calls": 32
+  },
+  {
+    "condition": "privacy-1",
+    "policy": "immediate_menu",
+    "lifecycle": "settle",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 4
+  },
+  {
+    "condition": "privacy-1",
+    "policy": "whole_object",
+    "lifecycle": "settle",
+    "joint": true,
+    "endpoint": true,
+    "early": false,
+    "native_calls": 4
+  },
+  {
+    "condition": "privacy-1",
+    "policy": "field_restore",
+    "lifecycle": "settle",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 5
+  },
+  {
+    "condition": "privacy-1",
+    "policy": "expert_condition",
+    "lifecycle": "settle",
+    "joint": true,
+    "endpoint": true,
+    "early": false,
+    "native_calls": 5
+  },
+  {
+    "condition": "privacy-1",
+    "policy": "frozen_terminal_guard",
+    "lifecycle": "settle",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 25
+  },
+  {
+    "condition": "privacy-1",
+    "policy": "trace_guard",
+    "lifecycle": "settle",
+    "joint": true,
+    "endpoint": true,
+    "early": false,
+    "native_calls": 25
+  },
+  {
+    "condition": "privacy-1",
+    "policy": "strong_simulation",
+    "lifecycle": "settle",
+    "joint": true,
+    "endpoint": true,
+    "early": false,
+    "native_calls": 26
+  },
+  {
+    "condition": "privacy-4",
+    "policy": "immediate_menu",
+    "lifecycle": "cancel",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 12
+  },
+  {
+    "condition": "privacy-4",
+    "policy": "whole_object",
+    "lifecycle": "cancel",
+    "joint": true,
+    "endpoint": true,
+    "early": false,
+    "native_calls": 10
+  },
+  {
+    "condition": "privacy-4",
+    "policy": "field_restore",
+    "lifecycle": "cancel",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 13
+  },
+  {
+    "condition": "privacy-4",
+    "policy": "expert_condition",
+    "lifecycle": "cancel",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 13
+  },
+  {
+    "condition": "privacy-4",
+    "policy": "frozen_terminal_guard",
+    "lifecycle": "cancel",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 26
+  },
+  {
+    "condition": "privacy-4",
+    "policy": "trace_guard",
+    "lifecycle": "cancel",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 26
+  },
+  {
+    "condition": "privacy-4",
+    "policy": "strong_simulation",
+    "lifecycle": "cancel",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 18
+  },
+  {
+    "condition": "privacy-4",
+    "policy": "immediate_menu",
+    "lifecycle": "settle",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 4
+  },
+  {
+    "condition": "privacy-4",
+    "policy": "whole_object",
+    "lifecycle": "settle",
+    "joint": true,
+    "endpoint": true,
+    "early": false,
+    "native_calls": 4
+  },
+  {
+    "condition": "privacy-4",
+    "policy": "field_restore",
+    "lifecycle": "settle",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 5
+  },
+  {
+    "condition": "privacy-4",
+    "policy": "expert_condition",
+    "lifecycle": "settle",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 5
+  },
+  {
+    "condition": "privacy-4",
+    "policy": "frozen_terminal_guard",
+    "lifecycle": "settle",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 17
+  },
+  {
+    "condition": "privacy-4",
+    "policy": "trace_guard",
+    "lifecycle": "settle",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 17
+  },
+  {
+    "condition": "privacy-4",
+    "policy": "strong_simulation",
+    "lifecycle": "settle",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 10
+  },
+  {
+    "condition": "privacy-2",
+    "policy": "immediate_menu",
+    "lifecycle": "cancel",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 12
+  },
+  {
+    "condition": "privacy-2",
+    "policy": "whole_object",
+    "lifecycle": "cancel",
+    "joint": true,
+    "endpoint": true,
+    "early": false,
+    "native_calls": 10
+  },
+  {
+    "condition": "privacy-2",
+    "policy": "field_restore",
+    "lifecycle": "cancel",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 13
+  },
+  {
+    "condition": "privacy-2",
+    "policy": "expert_condition",
+    "lifecycle": "cancel",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 13
+  },
+  {
+    "condition": "privacy-2",
+    "policy": "frozen_terminal_guard",
+    "lifecycle": "cancel",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 26
+  },
+  {
+    "condition": "privacy-2",
+    "policy": "trace_guard",
+    "lifecycle": "cancel",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 26
+  },
+  {
+    "condition": "privacy-2",
+    "policy": "strong_simulation",
+    "lifecycle": "cancel",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 18
+  },
+  {
+    "condition": "privacy-2",
+    "policy": "immediate_menu",
+    "lifecycle": "settle",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 4
+  },
+  {
+    "condition": "privacy-2",
+    "policy": "whole_object",
+    "lifecycle": "settle",
+    "joint": true,
+    "endpoint": true,
+    "early": false,
+    "native_calls": 4
+  },
+  {
+    "condition": "privacy-2",
+    "policy": "field_restore",
+    "lifecycle": "settle",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 5
+  },
+  {
+    "condition": "privacy-2",
+    "policy": "expert_condition",
+    "lifecycle": "settle",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 5
+  },
+  {
+    "condition": "privacy-2",
+    "policy": "frozen_terminal_guard",
+    "lifecycle": "settle",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 17
+  },
+  {
+    "condition": "privacy-2",
+    "policy": "trace_guard",
+    "lifecycle": "settle",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 17
+  },
+  {
+    "condition": "privacy-2",
+    "policy": "strong_simulation",
+    "lifecycle": "settle",
+    "joint": true,
+    "endpoint": true,
+    "early": true,
+    "native_calls": 10
+  }
+]
